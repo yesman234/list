@@ -27,7 +27,7 @@ body {
 
 h1 {
   text-align: center;
-  background-color: #f4a226;
+  background-color: #eca32e;
   font-family: "Monoton";
   font-size: 8rem;
   text-transform: uppercase;
@@ -54,8 +54,8 @@ h3 {
 button,
 select,
 input {
-  background-color: #ffebb3;
-  color: #996645;
+  background-color: #736239;
+  color: #eb5d21;
   font-family: inherit;
   border: none;
   border-radius: 10rem;
@@ -71,12 +71,12 @@ input {
 }
 
 .list {
-  background-color: #5a3e2b;
-  color: #ffebb3;
+  background-color: #f7873b;
+  background-image: url("../public/tree.png");
+  color: #6c5820;
   padding: 4rem 0;
-  flex-direction: column;
-  gap: 3.2rem;
-  align-items: center;
+  display: flex;
+  justify-content: space-between;
 }
 
 .actions button,

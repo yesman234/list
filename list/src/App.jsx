@@ -69,7 +69,7 @@ function Form({onAddItems}){
   )
 }
 function PackingList({items,onDeleteItem, onToggleItem}){
-  return <div className="list">List
+  return <div className="list">
   <ul>
   {items.map(item => (
        <Item item={item} onDeleteItem={onDeleteItem} key={item.id} onToggleItem={onToggleItem}/>
